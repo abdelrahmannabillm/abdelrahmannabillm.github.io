@@ -13,6 +13,7 @@ A single-page portfolio showcasing Power BI work (AdventureWorks &amp; Maven Mar
 └── assets/
     ├── img/                    profile photo (drop profile.jpg here)
     ├── cv/                     resume PDF
+    ├── certs/                  EraaSoft diploma certificate
     ├── projects/               .pbix downloads
     └── screenshots/
         ├── adventureworks/
